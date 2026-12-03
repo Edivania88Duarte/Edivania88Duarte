@@ -1,7 +1,7 @@
 # 👋 Olá, rede!
 
 Eu sou a **Edi** 😊  
-Desenvolvedora **Full Stack**, graduada em **Análise e Desenvolvimento de Sistemas**, estudante de **Computação em Nuvem (AWS)** e **empreendedora**.
+Desenvolvedora **Full Stack**, graduada em **Análise e Desenvolvimento de Sistemas**, estudante de **Computação em Nuvem (AWS), Produção Multimídia (UFCA)** e **empreendedora**.
 
 ![EDI_DEV_3](https://github.com/user-attachments/assets/2b6311b1-ed7c-48e8-92f2-b02d9e2d97cf)
 
@@ -24,6 +24,7 @@ Atualmente, desenvolvo projetos utilizando:
 - **C#**
 - **Inteligência Artificial (n8n)**
 - **AWS**
+- **BUBBLE.IO**
 
 Aqui no GitHub, compartilho meus estudos, experimentos e projetos reais, transformando cada repositório em parte do meu universo de desenvolvimento. 🪐💻
 
